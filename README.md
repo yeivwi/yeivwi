@@ -1,16 +1,17 @@
-## Hi there 👋
+# ⛧ YEIVWI ⛧
 
-<!--
-**yeivwi/yeivwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ʏᴇɪᴠᴡɪ // PHP • JS • Web**
+  
+࿊ _“Whole Lotta Code”_ ࿊
 
-Here are some ideas to get you started:
+```
+echo "⛷️  Slatt Mode Activated";
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+∗ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ɪɴ ᴅᴀʀᴋ, ᴄᴏᴅɪɴɢ ᴛᴏ ɴᴇᴡ ʙᴇᴀᴛꜱ ∗
+
+[IG](https://instagram.com/) • [X](https://x.com/) • [Email](mailto:tucorreo@email.com)
+
+---
+
+![carti-vibes](https://media.giphy.com/media/FlodpfQUBSp20/giphy.gif)
